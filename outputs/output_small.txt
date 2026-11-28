@@ -1,0 +1,74 @@
+============================================================
+MINI-COURIER PLANNER   dataset: small
+============================================================
+Parcels: 12   Graph nodes: 8   Capacity: 22 kg
+
+######## TRIP 1 ########
+
+--- Phase 2: Packing plan ---
+Parcels sorted by deadline (then priority):
+  ID      Dest   Wt  Pri  Deadline  Value
+  P02        2    3    5         2     50
+  P06        6    6    5         3     50
+  P11        4    3    4         3     40
+  P01        1    5    4         4     40
+  P09        5    5    4         4     40
+  P04        4    4    3         5     30
+  P07        7    7    3         6     30
+  P08        2    2    2         7     20
+  P03        3    8    2         8     20
+  P12        7    4    2         8     20
+  P05        5    2    1         9     10
+  P10        1    9    1        10     10
+
+DP table (rows = parcels considered, columns = capacity)
+         0   1   2   3   4   5   6   7   8   9  10  11  12  13  14  15  16  17  18  19  20  21  22
+ none    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+  P02    0   0   0  50  50  50  50  50  50  50  50  50  50  50  50  50  50  50  50  50  50  50  50
+  P06    0   0   0  50  50  50  50  50  50 100 100 100 100 100 100 100 100 100 100 100 100 100 100
+  P11    0   0   0  50  50  50  90  90  90 100 100 100 140 140 140 140 140 140 140 140 140 140 140
+  P01    0   0   0  50  50  50  90  90  90 100 100 130 140 140 140 140 140 180 180 180 180 180 180
+  P09    0   0   0  50  50  50  90  90  90 100 100 130 140 140 140 140 170 180 180 180 180 180 220
+  P04    0   0   0  50  50  50  90  90  90 100 120 130 140 140 140 160 170 180 180 180 200 210 220
+  P07    0   0   0  50  50  50  90  90  90 100 120 130 140 140 140 160 170 180 180 180 200 210 220
+  P08    0   0  20  50  50  70  90  90 110 110 120 130 140 150 160 160 170 180 190 200 200 210 220
+  P03    0   0  20  50  50  70  90  90 110 110 120 130 140 150 160 160 170 180 190 200 200 210 220
+  P12    0   0  20  50  50  70  90  90 110 110 120 130 140 150 160 160 170 180 190 200 200 210 220
+  P05    0   0  20  50  50  70  90  90 110 110 120 130 140 150 160 160 170 180 190 200 200 210 220
+  P10    0   0  20  50  50  70  90  90 110 110 120 130 140 150 160 160 170 180 190 200 200 210 220
+
+Truck capacity     : 22 kg
+Parcels selected   : 5
+Total weight loaded: 22 kg
+Total value (DP)   : 220
+Selected parcels   : P02, P06, P11, P01, P09
+(greedy would give : 210)
+
+--- Phase 3: Route ---
+Stops to visit: ['Sector 14', 'DLF Phase 3', 'Golf Course Rd', 'MG Road', 'Udyog Vihar']
+
+Shortest distances between stops (Dijkstra):
+            0      1      2      4      5      6
+    0     0.0    6.0    5.0    7.0    4.0   11.0
+    1     6.0    0.0    9.0   13.0    5.0   12.0
+    2     5.0    9.0    0.0    4.0    9.0    9.0
+    4     7.0   13.0    4.0    0.0   11.0    5.0
+    5     4.0    5.0    9.0   11.0    0.0    7.0
+    6    11.0   12.0    9.0    5.0    7.0    0.0
+
+Delivery order (nearest neighbour):
+  0 -> 5 -> 1 -> 2 -> 4 -> 6 -> 0
+  Depot (Gurugram) -> MG Road -> Sector 14 -> DLF Phase 3 -> Golf Course Rd -> Udyog Vihar -> Depot (Gurugram)
+Full road path: 0 -> 5 -> 1 -> 2 -> 4 -> 6 -> 3 -> 0
+Total route length: 38.0 km
+Estimated driving time: 1.27 hours (at 30 km/h)
+All selected parcels reach before their deadline.
+
+Brute force best route: [0, 1, 5, 6, 4, 2, 0]  length = 32.0 km
+Nearest neighbour is 18.8% longer than the best route
+
+--- Time taken by each step ---
+  sorting   : 0.019 ms
+  knapsack  : 0.026 ms
+  dijkstra  : 0.055 ms
+  tsp       : 0.009 ms

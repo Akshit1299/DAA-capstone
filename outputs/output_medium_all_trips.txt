@@ -1,0 +1,474 @@
+============================================================
+MINI-COURIER PLANNER   dataset: medium
+============================================================
+Parcels: 100   Graph nodes: 40   Capacity: 100 kg
+
+######## TRIP 1 ########
+
+--- Phase 2: Packing plan ---
+Parcels sorted by deadline (then priority):
+  ID      Dest   Wt  Pri  Deadline  Value
+  P0060     29    3    5         1     50
+  P0093     17    2    4         1     40
+  P0051     36    3    1         1     10
+  P0059     10    9    5         2     50
+  P0066     33    8    5         2     50
+  P0037     32    6    1         2     10
+  P0100     23    1    3         3     30
+  P0020      8    6    5         4     50
+  P0090      4    3    4         5     40
+  P0073     26    8    3         5     30
+  P0092      6   10    2         5     20
+  P0017     26    7    4         7     40
+  P0065     13    5    1         7     10
+  P0003     23    3    5         8     50
+  P0025     39    6    4         8     40
+  P0072     29    3    4         8     40
+  P0084     19    9    1         8     10
+  P0007     26    9    3         9     30
+  P0076     24    3    3         9     30
+  P0021      7    1    5        10     50
+  P0010     10    2    2        10     20
+  P0027     31    5    1        10     10
+  P0019      5    4    4        11     40
+  P0047     26    2    2        11     20
+  P0078     32    3    2        11     20
+  P0068     33   10    5        13     50
+  P0071     34    5    5        13     50
+  P0041      7    4    4        13     40
+  P0038     18    8    3        13     30
+  P0018     31    7    1        13     10
+  P0029     11    9    1        14     10
+  P0074     16    7    1        14     10
+  P0009     27    6    4        15     40
+  P0040     23    6    1        15     10
+  P0054     14    5    5        16     50
+  P0035     15   10    2        16     20
+  P0064      7    9    1        16     10
+  P0096     16    2    2        17     20
+  P0053     13    4    1        17     10
+  P0085     15    2    1        17     10
+  P0091     18    1    1        17     10
+  P0094     22    9    4        18     40
+  P0086     18    1    2        18     20
+  P0099     29    9    2        18     20
+  P0089     32    6    1        18     10
+  P0012     38    3    3        19     30
+  P0004     32    1    2        19     20
+  P0098     20    9    2        19     20
+  P0031     35    1    5        20     50
+  P0097      4    3    2        20     20
+  P0014     24   10    5        21     50
+  P0080     27    4    3        21     30
+  P0062      8    9    1        21     10
+  P0079     28    9    4        22     40
+  P0081      6    6    1        22     10
+  P0024     25    3    3        23     30
+  P0032      6    5    5        24     50
+  P0016      4    8    5        26     50
+  P0005      9    4    4        26     40
+  P0087      9    7    3        26     30
+  P0077     30    4    1        26     10
+  P0045     13    8    2        28     20
+  P0052      7    9    2        28     20
+  P0006     32    2    2        29     20
+  P0046     22    2    4        30     40
+  P0002     25    6    1        30     10
+  P0063     34    9    5        31     50
+  P0026      8    8    4        31     40
+  P0028      7    6    3        31     30
+  P0061     10    3    2        31     20
+  P0011     15    4    1        32     10
+  P0057     23    8    5        34     50
+  P0083      2    7    3        34     30
+  P0036     26    4    2        34     20
+  P0069     18    8    5        35     50
+  P0013      1    3    4        35     40
+  P0055     38    6    3        35     30
+  P0033     11    6    2        35     20
+  P0058     27    9    2        35     20
+  P0050     31    6    2        36     20
+  P0088     10    9    5        37     50
+  P0048      9    1    2        38     20
+  P0049     30    3    5        39     50
+  P0042     22    4    4        40     40
+  P0022     35    2    3        40     30
+  P0067      5    8    3        40     30
+  P0023      2    2    2        40     20
+  P0034     35    9    3        41     30
+  P0015      9    9    5        42     50
+  P0043      1    8    3        42     30
+  P0030     34    6    2        45     20
+  P0070     31    9    2        45     20
+  P0095      9    1    5        46     50
+  P0044      6    2    4        46     40
+  P0082     36    8    4        46     40
+  P0001     37    8    3        46     30
+  P0008     28    9    3        46     30
+  P0075     20    2    2        46     20
+  P0039     39    6    4        47     40
+  P0056     27    3    1        48     10
+
+Truck capacity     : 100 kg
+Parcels selected   : 36
+Total weight loaded: 100 kg
+Total value (DP)   : 1290
+Selected parcels   : P0060, P0093, P0100, P0020, P0090, P0003, P0025, P0072, P0076, P0021, P0010, P0019, P0047, P0071, P0041, P0054, P0096, P0091, P0086, P0012, P0004, P0031, P0080, P0024, P0032, P0005, P0006, P0046, P0013, P0048, P0049, P0042, P0022, P0023, P0095, P0044
+(greedy would give : 1290)
+
+--- Phase 3: Route ---
+Stops to visit: ['Customer 1', 'Customer 2', 'Customer 4', 'Customer 5', 'Customer 6', 'Customer 7', 'Customer 8', 'Customer 9', 'Customer 10', 'Customer 14', 'Customer 16', 'Customer 17', 'Customer 18', 'Customer 22', 'Customer 23', 'Customer 24', 'Customer 25', 'Customer 26', 'Customer 27', 'Customer 29', 'Customer 30', 'Customer 32', 'Customer 34', 'Customer 35', 'Customer 38', 'Customer 39']
+
+Delivery order (nearest neighbour):
+  0 -> 27 -> 8 -> 6 -> 25 -> 22 -> 38 -> 32 -> 26 -> 16 -> 14 -> 35 -> 2 -> 5 -> 23 -> 1 -> 10 -> 18 -> 7 -> 9 -> 17 -> 4 -> 30 -> 29 -> 24 -> 39 -> 34 -> 0
+Total route length: 508.5 km
+Estimated driving time: 16.95 hours (at 30 km/h)
+Parcels that will miss their deadline:
+   P0060: arrives at 13.2 h, deadline 1 h
+   P0093: arrives at 11.71 h, deadline 1 h
+   P0100: arrives at 7.91 h, deadline 3 h
+   P0090: arrives at 12.35 h, deadline 5 h
+   P0025: arrives at 14.21 h, deadline 8 h
+   P0072: arrives at 13.2 h, deadline 8 h
+   P0076: arrives at 13.72 h, deadline 9 h
+   P0021: arrives at 10.71 h, deadline 10 h
+   P0010: arrives at 10.45 h, deadline 10 h
+   P0071: arrives at 14.51 h, deadline 13 h
+
+--- Time taken by each step ---
+  sorting   : 0.150 ms
+  knapsack  : 0.756 ms
+  dijkstra  : 1.250 ms
+  tsp       : 0.042 ms
+
+Parcels left for next trip: 64
+
+######## TRIP 2 ########
+
+--- Phase 2: Packing plan ---
+Parcels sorted by deadline (then priority):
+  ID      Dest   Wt  Pri  Deadline  Value
+  P0051     36    3    1         1     10
+  P0059     10    9    5         2     50
+  P0066     33    8    5         2     50
+  P0037     32    6    1         2     10
+  P0073     26    8    3         5     30
+  P0092      6   10    2         5     20
+  P0017     26    7    4         7     40
+  P0065     13    5    1         7     10
+  P0084     19    9    1         8     10
+  P0007     26    9    3         9     30
+  P0027     31    5    1        10     10
+  P0078     32    3    2        11     20
+  P0068     33   10    5        13     50
+  P0038     18    8    3        13     30
+  P0018     31    7    1        13     10
+  P0029     11    9    1        14     10
+  P0074     16    7    1        14     10
+  P0009     27    6    4        15     40
+  P0040     23    6    1        15     10
+  P0035     15   10    2        16     20
+  P0064      7    9    1        16     10
+  P0053     13    4    1        17     10
+  P0085     15    2    1        17     10
+  P0094     22    9    4        18     40
+  P0099     29    9    2        18     20
+  P0089     32    6    1        18     10
+  P0098     20    9    2        19     20
+  P0097      4    3    2        20     20
+  P0014     24   10    5        21     50
+  P0062      8    9    1        21     10
+  P0079     28    9    4        22     40
+  P0081      6    6    1        22     10
+  P0016      4    8    5        26     50
+  P0087      9    7    3        26     30
+  P0077     30    4    1        26     10
+  P0045     13    8    2        28     20
+  P0052      7    9    2        28     20
+  P0002     25    6    1        30     10
+  P0063     34    9    5        31     50
+  P0026      8    8    4        31     40
+  P0028      7    6    3        31     30
+  P0061     10    3    2        31     20
+  P0011     15    4    1        32     10
+  P0057     23    8    5        34     50
+  P0083      2    7    3        34     30
+  P0036     26    4    2        34     20
+  P0069     18    8    5        35     50
+  P0055     38    6    3        35     30
+  P0033     11    6    2        35     20
+  P0058     27    9    2        35     20
+  P0050     31    6    2        36     20
+  P0088     10    9    5        37     50
+  P0067      5    8    3        40     30
+  P0034     35    9    3        41     30
+  P0015      9    9    5        42     50
+  P0043      1    8    3        42     30
+  P0030     34    6    2        45     20
+  P0070     31    9    2        45     20
+  P0082     36    8    4        46     40
+  P0001     37    8    3        46     30
+  P0008     28    9    3        46     30
+  P0075     20    2    2        46     20
+  P0039     39    6    4        47     40
+  P0056     27    3    1        48     10
+
+Truck capacity     : 100 kg
+Parcels selected   : 16
+Total weight loaded: 100 kg
+Total value (DP)   : 610
+Selected parcels   : P0059, P0066, P0017, P0078, P0009, P0085, P0097, P0016, P0063, P0061, P0057, P0069, P0088, P0015, P0075, P0039
+(greedy would give : 610)
+
+--- Phase 3: Route ---
+Stops to visit: ['Customer 4', 'Customer 9', 'Customer 10', 'Customer 15', 'Customer 18', 'Customer 20', 'Customer 23', 'Customer 26', 'Customer 27', 'Customer 32', 'Customer 33', 'Customer 34', 'Customer 39']
+
+Delivery order (nearest neighbour):
+  0 -> 20 -> 27 -> 23 -> 32 -> 26 -> 33 -> 4 -> 15 -> 9 -> 18 -> 10 -> 39 -> 34 -> 0
+Total route length: 391.5 km
+Estimated driving time: 13.05 hours (at 30 km/h)
+Parcels that will miss their deadline:
+   P0059: arrives at 7.88 h, deadline 2 h
+   P0066: arrives at 4.25 h, deadline 2 h
+
+--- Time taken by each step ---
+  sorting   : 0.085 ms
+  knapsack  : 0.452 ms
+  dijkstra  : 0.540 ms
+  tsp       : 0.031 ms
+
+Parcels left for next trip: 48
+
+######## TRIP 3 ########
+
+--- Phase 2: Packing plan ---
+Parcels sorted by deadline (then priority):
+  ID      Dest   Wt  Pri  Deadline  Value
+  P0051     36    3    1         1     10
+  P0037     32    6    1         2     10
+  P0073     26    8    3         5     30
+  P0092      6   10    2         5     20
+  P0065     13    5    1         7     10
+  P0084     19    9    1         8     10
+  P0007     26    9    3         9     30
+  P0027     31    5    1        10     10
+  P0068     33   10    5        13     50
+  P0038     18    8    3        13     30
+  P0018     31    7    1        13     10
+  P0029     11    9    1        14     10
+  P0074     16    7    1        14     10
+  P0040     23    6    1        15     10
+  P0035     15   10    2        16     20
+  P0064      7    9    1        16     10
+  P0053     13    4    1        17     10
+  P0094     22    9    4        18     40
+  P0099     29    9    2        18     20
+  P0089     32    6    1        18     10
+  P0098     20    9    2        19     20
+  P0014     24   10    5        21     50
+  P0062      8    9    1        21     10
+  P0079     28    9    4        22     40
+  P0081      6    6    1        22     10
+  P0087      9    7    3        26     30
+  P0077     30    4    1        26     10
+  P0045     13    8    2        28     20
+  P0052      7    9    2        28     20
+  P0002     25    6    1        30     10
+  P0026      8    8    4        31     40
+  P0028      7    6    3        31     30
+  P0011     15    4    1        32     10
+  P0083      2    7    3        34     30
+  P0036     26    4    2        34     20
+  P0055     38    6    3        35     30
+  P0033     11    6    2        35     20
+  P0058     27    9    2        35     20
+  P0050     31    6    2        36     20
+  P0067      5    8    3        40     30
+  P0034     35    9    3        41     30
+  P0043      1    8    3        42     30
+  P0030     34    6    2        45     20
+  P0070     31    9    2        45     20
+  P0082     36    8    4        46     40
+  P0001     37    8    3        46     30
+  P0008     28    9    3        46     30
+  P0056     27    3    1        48     10
+
+Truck capacity     : 100 kg
+Parcels selected   : 13
+Total weight loaded: 100 kg
+Total value (DP)   : 460
+Selected parcels   : P0073, P0068, P0038, P0094, P0014, P0079, P0087, P0026, P0028, P0083, P0036, P0055, P0082
+(greedy would give : 460)
+
+--- Phase 3: Route ---
+Stops to visit: ['Customer 2', 'Customer 7', 'Customer 8', 'Customer 9', 'Customer 18', 'Customer 22', 'Customer 24', 'Customer 26', 'Customer 28', 'Customer 33', 'Customer 36', 'Customer 38']
+
+Delivery order (nearest neighbour):
+  0 -> 36 -> 33 -> 26 -> 2 -> 8 -> 28 -> 22 -> 38 -> 9 -> 7 -> 18 -> 24 -> 0
+Total route length: 413.2 km
+Estimated driving time: 13.77 hours (at 30 km/h)
+All selected parcels reach before their deadline.
+
+--- Time taken by each step ---
+  sorting   : 0.059 ms
+  knapsack  : 0.335 ms
+  dijkstra  : 0.599 ms
+  tsp       : 0.017 ms
+
+Parcels left for next trip: 35
+
+######## TRIP 4 ########
+
+--- Phase 2: Packing plan ---
+Parcels sorted by deadline (then priority):
+  ID      Dest   Wt  Pri  Deadline  Value
+  P0051     36    3    1         1     10
+  P0037     32    6    1         2     10
+  P0092      6   10    2         5     20
+  P0065     13    5    1         7     10
+  P0084     19    9    1         8     10
+  P0007     26    9    3         9     30
+  P0027     31    5    1        10     10
+  P0018     31    7    1        13     10
+  P0029     11    9    1        14     10
+  P0074     16    7    1        14     10
+  P0040     23    6    1        15     10
+  P0035     15   10    2        16     20
+  P0064      7    9    1        16     10
+  P0053     13    4    1        17     10
+  P0099     29    9    2        18     20
+  P0089     32    6    1        18     10
+  P0098     20    9    2        19     20
+  P0062      8    9    1        21     10
+  P0081      6    6    1        22     10
+  P0077     30    4    1        26     10
+  P0045     13    8    2        28     20
+  P0052      7    9    2        28     20
+  P0002     25    6    1        30     10
+  P0011     15    4    1        32     10
+  P0033     11    6    2        35     20
+  P0058     27    9    2        35     20
+  P0050     31    6    2        36     20
+  P0067      5    8    3        40     30
+  P0034     35    9    3        41     30
+  P0043      1    8    3        42     30
+  P0030     34    6    2        45     20
+  P0070     31    9    2        45     20
+  P0001     37    8    3        46     30
+  P0008     28    9    3        46     30
+  P0056     27    3    1        48     10
+
+Truck capacity     : 100 kg
+Parcels selected   : 15
+Total weight loaded: 100 kg
+Total value (DP)   : 320
+Selected parcels   : P0051, P0007, P0053, P0099, P0077, P0045, P0033, P0050, P0067, P0034, P0043, P0030, P0001, P0008, P0056
+(greedy would give : 320)
+
+--- Phase 3: Route ---
+Stops to visit: ['Customer 1', 'Customer 5', 'Customer 11', 'Customer 13', 'Customer 26', 'Customer 27', 'Customer 28', 'Customer 29', 'Customer 30', 'Customer 31', 'Customer 34', 'Customer 35', 'Customer 36', 'Customer 37']
+
+Delivery order (nearest neighbour):
+  0 -> 36 -> 11 -> 26 -> 35 -> 5 -> 27 -> 13 -> 1 -> 37 -> 30 -> 29 -> 31 -> 34 -> 28 -> 0
+Total route length: 458.0 km
+Estimated driving time: 15.27 hours (at 30 km/h)
+All selected parcels reach before their deadline.
+
+--- Time taken by each step ---
+  sorting   : 0.041 ms
+  knapsack  : 0.232 ms
+  dijkstra  : 0.575 ms
+  tsp       : 0.017 ms
+
+Parcels left for next trip: 20
+
+######## TRIP 5 ########
+
+--- Phase 2: Packing plan ---
+Parcels sorted by deadline (then priority):
+  ID      Dest   Wt  Pri  Deadline  Value
+  P0037     32    6    1         2     10
+  P0092      6   10    2         5     20
+  P0065     13    5    1         7     10
+  P0084     19    9    1         8     10
+  P0027     31    5    1        10     10
+  P0018     31    7    1        13     10
+  P0029     11    9    1        14     10
+  P0074     16    7    1        14     10
+  P0040     23    6    1        15     10
+  P0035     15   10    2        16     20
+  P0064      7    9    1        16     10
+  P0089     32    6    1        18     10
+  P0098     20    9    2        19     20
+  P0062      8    9    1        21     10
+  P0081      6    6    1        22     10
+  P0052      7    9    2        28     20
+  P0002     25    6    1        30     10
+  P0011     15    4    1        32     10
+  P0058     27    9    2        35     20
+  P0070     31    9    2        45     20
+
+Truck capacity     : 100 kg
+Parcels selected   : 14
+Total weight loaded: 100 kg
+Total value (DP)   : 200
+Selected parcels   : P0037, P0092, P0065, P0027, P0040, P0035, P0089, P0098, P0081, P0052, P0002, P0011, P0058, P0070
+(greedy would give : 200)
+
+--- Phase 3: Route ---
+Stops to visit: ['Customer 6', 'Customer 7', 'Customer 13', 'Customer 15', 'Customer 20', 'Customer 23', 'Customer 25', 'Customer 27', 'Customer 31', 'Customer 32']
+
+Delivery order (nearest neighbour):
+  0 -> 20 -> 27 -> 13 -> 7 -> 15 -> 31 -> 32 -> 23 -> 6 -> 25 -> 0
+Total route length: 373.5 km
+Estimated driving time: 12.45 hours (at 30 km/h)
+Parcels that will miss their deadline:
+   P0037: arrives at 7.45 h, deadline 2 h
+   P0092: arrives at 10.2 h, deadline 5 h
+
+--- Time taken by each step ---
+  sorting   : 0.022 ms
+  knapsack  : 0.129 ms
+  dijkstra  : 0.375 ms
+  tsp       : 0.011 ms
+
+Parcels left for next trip: 6
+
+######## TRIP 6 ########
+
+--- Phase 2: Packing plan ---
+Parcels sorted by deadline (then priority):
+  ID      Dest   Wt  Pri  Deadline  Value
+  P0084     19    9    1         8     10
+  P0018     31    7    1        13     10
+  P0029     11    9    1        14     10
+  P0074     16    7    1        14     10
+  P0064      7    9    1        16     10
+  P0062      8    9    1        21     10
+
+Truck capacity     : 100 kg
+Parcels selected   : 6
+Total weight loaded: 50 kg
+Total value (DP)   : 60
+Selected parcels   : P0084, P0018, P0029, P0074, P0064, P0062
+(greedy would give : 60)
+
+--- Phase 3: Route ---
+Stops to visit: ['Customer 7', 'Customer 8', 'Customer 11', 'Customer 16', 'Customer 19', 'Customer 31']
+
+Delivery order (nearest neighbour):
+  0 -> 11 -> 16 -> 31 -> 19 -> 7 -> 8 -> 0
+Total route length: 259.0 km
+Estimated driving time: 8.63 hours (at 30 km/h)
+All selected parcels reach before their deadline.
+
+Brute force best route: [0, 8, 7, 19, 31, 11, 16, 0]  length = 259.0 km
+Nearest neighbour is 0.0% longer than the best route
+
+--- Time taken by each step ---
+  sorting   : 0.006 ms
+  knapsack  : 0.039 ms
+  dijkstra  : 0.231 ms
+  tsp       : 0.007 ms
+
+Parcels left for next trip: 0
